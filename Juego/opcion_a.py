@@ -55,7 +55,7 @@ class CriptaNigromante(JuegoBase):
     
     def es_terminal(self,estado):
         #Extraccion
-        turno, pv_pal, pv_nig, _, _, _, = estado
+        turno, pv_pal, pv_nig, _, _, _, _ = estado
         
         #Alguien murio
         if pv_pal <= 0 or pv_nig <= 0: 
@@ -109,7 +109,7 @@ class CriptaNigromante(JuegoBase):
             #Tabla del paladin
             acciones.append("Espada")
             acciones.append("Golpe sagrado")
-            if not esc_nig:
+            if not esc_pal:
                 acciones.append("Escudo")
             if pocion:
                 acciones.append("Poción")
